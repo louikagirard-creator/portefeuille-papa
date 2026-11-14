@@ -68,7 +68,7 @@
     };
     var ajoute = function (id, cfg) { var el = document.getElementById(id); if (el) graphes.push(new Chart(el, cfg)); };
 
-    var metaux = [['Or', 4048.37, 5595.47], ['Argent', 51.77, 121.62], ['Platine', 1526.5, 2920], ['Palladium', 1012, 3440]];
+    var metaux = [['Or', 3875.68, 5595.47], ['Argent', 48.74, 121.62], ['Platine', 1486.85, 2920], ['Palladium', 988.55, 3440]];
     var o = base();
     o.indexAxis = 'y';
     o.plugins.tooltip.callbacks = { label: function (x) { var m = metaux[x.dataIndex]; return nf(0).format(x.raw) + ' % · ' + nf(2).format(m[1]) + ' $ vs record ' + nf(0).format(m[2]) + ' $'; } };
