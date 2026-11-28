@@ -1,25 +1,25 @@
 // Données relevées à la main (mises à jour chaque samedi). Les prix en direct viennent des widgets TradingView.
 window.DATA = {
-  miseAJour: "21 novembre 2026",
-  fermeture: "vendredi 20 novembre 2026",
+  miseAJour: "28 novembre 2026",
+  fermeture: "vendredi 27 novembre 2026",
 
   // Détroit d'Ormuz — hormuz.now (comptage AIS) et IMF PortWatch
   ormuzPeriodes: [
-    { libelle: "1 jour (20 nov.)", observe: 13, normal: 85 },
-    { libelle: "7 derniers jours", observe: 51, normal: 594 },
-    { libelle: "30 derniers jours", observe: 218, normal: 2544 }
+    { libelle: "1 jour (27 nov.)", observe: 8, normal: 85 },
+    { libelle: "7 derniers jours", observe: 37, normal: 594 },
+    { libelle: "30 derniers jours", observe: 209, normal: 2544 }
   ],
   ormuzNormalParJour: 85,
   ormuzMensuel: [
     { mois: "janv.", v: 58.5 }, { mois: "févr.", v: 78.3 }, { mois: "mars", v: 3.2 },
     { mois: "avr.", v: 7.1 }, { mois: "mai", v: 3.9 }, { mois: "juin", v: 12.9 },
     { mois: "juil.", v: 10.2 }, { mois: "août", v: 4.7 }, { mois: "sept.", v: 3.6 },
-    { mois: "oct.", v: 3.8 }, { mois: "nov.*", v: 7.3 }
+    { mois: "oct.", v: 3.8 }, { mois: "nov.*", v: 7.0 }
   ],
   ormuzQuotidien: [
-    ["31 oct", 12], ["1 nov", 10], ["2 nov", 5], ["3 nov", 7], ["4 nov", 7], ["5 nov", 9], ["6 nov", 13],
     ["7 nov", 5], ["8 nov", 5], ["9 nov", 6], ["10 nov", 4], ["11 nov", 13], ["12 nov", 6], ["13 nov", 5],
-    ["14 nov", 6], ["15 nov", 6], ["16 nov", 6], ["17 nov", 5], ["18 nov", 9], ["19 nov", 6], ["20 nov", 13]
+    ["14 nov", 6], ["15 nov", 6], ["16 nov", 6], ["17 nov", 5], ["18 nov", 9], ["19 nov", 6], ["20 nov", 13],
+    ["21 nov", 14], ["22 nov", 3], ["23 nov", 6], ["24 nov", 5], ["25 nov", 6], ["26 nov", 2], ["27 nov", 8]
   ],
 
   // Exportations de pétrole 2025, milliers de barils/jour (brut + produits) — OPEP via Visual Capitalist
@@ -31,11 +31,11 @@ window.DATA = {
     ["Chine", 1322], ["Libye", 1285], ["Oman", 1136], ["Malaisie", 1014]
   ],
 
-  // Moyennes mensuelles 2026 (fxrates.com) — novembre partiel (au 20 nov.)
+  // Moyennes mensuelles 2026 (fxrates.com) — novembre partiel (au 27 nov.)
   devises: {
     mois: ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov."],
-    usdcad: [1.3779, 1.3651, 1.3712, 1.3751, 1.3730, 1.4036, 1.4118, 1.3908, 1.3961, 1.4140, 1.4159],
-    eurusd: [1.1738, 1.1824, 1.1558, 1.1706, 1.1673, 1.1518, 1.1417, 1.1593, 1.1513, 1.1202, 1.1111],
-    eurcad: [1.6173, 1.6140, 1.5848, 1.6097, 1.6027, 1.6165, 1.6119, 1.6123, 1.6073, 1.5839, 1.5731]
+    usdcad: [1.3779, 1.3651, 1.3712, 1.3751, 1.3730, 1.4036, 1.4118, 1.3908, 1.3961, 1.4140, 1.4190],
+    eurusd: [1.1738, 1.1824, 1.1558, 1.1706, 1.1673, 1.1518, 1.1417, 1.1593, 1.1513, 1.1202, 1.1072],
+    eurcad: [1.6173, 1.6140, 1.5848, 1.6097, 1.6027, 1.6165, 1.6119, 1.6123, 1.6073, 1.5839, 1.5710]
   }
 };
