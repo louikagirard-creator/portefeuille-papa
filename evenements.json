@@ -1,6 +1,6 @@
 {
   "_aide": "Tenu à jour par la tâche du samedi. dividendes : pour les titres que l'API Nasdaq ne couvre pas (titres canadiens, fonds). montant = par versement, dans la devise indiquée; parAn = nombre de versements par année. evenements : dates à venir affichées dans les alertes.",
-  "miseAJour": "2026-11-28",
+  "miseAJour": "2026-12-05",
   "dividendes": {
     "SU":  { "montant": 0.66, "devise": "CAD", "parAn": 4, "prochain": { "dateRegistre": "2026-12-03", "datePaiement": "2026-12-24" }, "source": "Suncor, communiqué du 3 nov. 2026 (hausse de 10 %)" },
     "CVE": { "montant": 0.22, "devise": "CAD", "parAn": 4, "prochain": { "dateRegistre": "2026-12-15", "datePaiement": "2026-12-31" }, "source": "Cenovus, communiqué du 3 nov. 2026" },
